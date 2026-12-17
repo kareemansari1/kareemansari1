@@ -8,7 +8,13 @@
 
 <p align="left"> <a href="https://x.com/KareemA79705567?t=ND7RAroK4aYZoqm2IVUt9w&s=09" target="blank"><img src="https://img.shields.io/twitter/follow/kareemansari?logo=twitter&style=for-the-badge" alt="kareemansari" /></a> </p>
 
-- 🌱  I’m currently learning Capgemini-Certification-Program-in-Java-Full-Stack.
+- 🌱  ### 💼 Experience & Technical Focus
+AI/ML Engineer experienced in building and deploying end-to-end predictive and generative AI systems—from data modeling to production cloud architectures.
+
+- **ML & Predictive Systems:** Regression, classification, forecasting & anomaly detection (**Python, Scikit-learn, Pandas, NumPy**)
+- **NLP & Generative AI:** Text processing, embeddings, **LLMs & RAG** pipelines
+- **MLOps:** Experiment tracking, model versioning, **CI/CD**, and serving via **FastAPI & Docker**
+- **Cloud & Automation:** Scalable, monitored AI deployments on **AWS**
 
 - 💬 Ask me about **Python, Machine Learning, NLP, Generative AI (LLMs/RAG), MLOps, and deploying scalable AI systems on the cloud.**
 
